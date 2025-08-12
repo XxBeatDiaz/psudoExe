@@ -1,0 +1,101 @@
+body {
+  background: linear-gradient(135deg, #d2e1ffc5, #9bc3c68a);
+}
+
+h1 {
+  font-size: xx-large;
+  font-weight: bold;
+  margin: 10px 0;
+  text-align: center;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+header p {
+  font-size: large;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-rows: repeat(5, 180px);
+  margin-bottom: 40px;
+  gap: 30px;
+}
+
+.card {
+  margin: 0 20px;
+  background: linear-gradient(135deg, #f8d46976, #ffffff);
+  border: 1px solid rgba(0, 153, 224, 0.874);
+  border-radius: 14px;
+}
+
+.card .headerCard {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card .headerCard .buttons {
+  margin: 20px;
+}
+
+.card .headerCard .buttons #delete {
+    padding: 7px;
+    border-radius: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    background: rgba(206, 200, 200, 0.372);
+}
+
+.card .headerCard .buttons #delete:hover {
+    color: red;
+    background: rgba(202, 197, 197, 0.831);
+}
+
+.card .headerCard h3 {
+  color: rgb(63, 58, 51);
+  margin: 20px;
+}
+
+.card .mainCard p {
+  margin: 0 20px;
+  color: rgba(91, 91, 91, 0.671);
+}
+
+.card .mainCard p::first-letter {
+  color: rgba(178, 123, 51, 0.831);
+  float: left;
+  margin-right: 6px;
+  line-height: 36px;
+  font-size: 42px;
+}
+
+.card .mainCard p::first-line {
+  font-weight: bold;
+}
+
+.card:has(#darkMode:checked) {
+  background: black;
+}
+
+.card:has(#darkMode:checked) h3 {
+  color: rgb(201, 197, 192);
+}
+
+.card:has(#darkMode:checked) .buttons #delete {
+    background: rgba(105, 97, 97, 0.689);
+    color: white;
+}
+
+.card:has(#darkMode:checked) .buttons #delete:hover {
+    background: rgba(171, 168, 168, 0.507);
+    color: red;
+}
+
+.card:has(#darkMode:checked) p {
+  color: #ddd;
+}
